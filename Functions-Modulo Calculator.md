@@ -11,9 +11,16 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+```
+def result(a, b):
+    print(a % b)
 
-Add code Here
+x = int(input("Enter the first number: "))
+y = int(input("Enter the second number: "))
 
+result(x, y)
+```
 ## Output
-
+![alt text](<Screenshot 2026-12-18 221649.png>)
 ## Result
+Thus, the Python program to define a function that computes the modulo of two numbers using the % operator was written and executed successfully, and the output was verified.
